@@ -146,7 +146,7 @@ impl U256 {
         let string_without_zero_padding = string_without_prefix.trim_start_matches('0');
 
         let (high, low) = if string_without_zero_padding.is_empty() {
-            // The string was uniquely made out of of `0`
+            // The string was uniquely made out of `0`
             (0, 0)
         } else if string_without_zero_padding.len() > 64 {
             return Err(FromStrError::StringTooLong);
@@ -189,7 +189,7 @@ impl U256 {
         let string_without_zero_padding = dec_str.trim_start_matches('0');
 
         let (high, low) = if string_without_zero_padding.is_empty() {
-            // The string was uniquely made out of of `0`
+            // The string was uniquely made out of `0`
             (0, 0)
         } else if string_without_zero_padding.len() > 78 {
             return Err(FromStrError::StringTooLong);
